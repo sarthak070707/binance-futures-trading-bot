@@ -1,0 +1,14 @@
+2026-06-01 13:10:35 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:10:36 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780299641282}
+2026-06-01 13:10:36 | DEBUG    | bot.client | Time synced. offset=4522ms
+2026-06-01 13:10:36 | INFO     | bot.client | Submitting MARKET BUY order: BTCUSDT qty=0.001
+2026-06-01 13:10:36 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780299641283, 'recvWindow': 5000}
+2026-06-01 13:10:37 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13673902347, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Cc2nmtBiWNiVMS9ujIAslD', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780299641640}
+2026-06-01 13:10:37 | INFO     | bot.orders | Order confirmed: orderId=13673902347 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:10:38 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780299643574}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Time synced. offset=4550ms
+2026-06-01 13:10:39 | INFO     | bot.client | Submitting LIMIT SELL order: BTCUSDT qty=0.001 price=95000.0
+2026-06-01 13:10:39 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1780299643574, 'recvWindow': 5000}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13673905187, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'oMDORNSUzprEcHRhXRjf9v', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780299643856}
+2026-06-01 13:10:39 | INFO     | bot.orders | Order confirmed: orderId=13673905187 status=NEW executedQty=0.0000 avgPrice=0.00

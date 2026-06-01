@@ -1,0 +1,41 @@
+2026-06-01 13:10:35 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:10:36 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780299641282}
+2026-06-01 13:10:36 | DEBUG    | bot.client | Time synced. offset=4522ms
+2026-06-01 13:10:36 | INFO     | bot.client | Submitting MARKET BUY order: BTCUSDT qty=0.001
+2026-06-01 13:10:36 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780299641283, 'recvWindow': 5000}
+2026-06-01 13:10:37 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13673902347, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Cc2nmtBiWNiVMS9ujIAslD', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780299641640}
+2026-06-01 13:10:37 | INFO     | bot.orders | Order confirmed: orderId=13673902347 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:10:38 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780299643574}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Time synced. offset=4550ms
+2026-06-01 13:10:39 | INFO     | bot.client | Submitting LIMIT SELL order: BTCUSDT qty=0.001 price=95000.0
+2026-06-01 13:10:39 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1780299643574, 'recvWindow': 5000}
+2026-06-01 13:10:39 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13673905187, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'oMDORNSUzprEcHRhXRjf9v', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780299643856}
+2026-06-01 13:10:39 | INFO     | bot.orders | Order confirmed: orderId=13673905187 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:45:21 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:45:22 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780301726992}
+2026-06-01 13:45:22 | DEBUG    | bot.client | Time synced. offset=4530ms
+2026-06-01 13:45:22 | INFO     | bot.client | Submitting STOP_LIMIT BUY order: BTCUSDT qty=0.001 price=96000.0 stopPrice=95000.0
+2026-06-01 13:45:22 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.001, 'price': 96000.0, 'stopPrice': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1780301726993, 'recvWindow': 5000}
+2026-06-01 13:45:22 | ERROR    | bot.client | API error on /fapi/v1/order: http=400 code=-4120 msg=Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-06-01 13:45:22 | ERROR    | bot.orders | Order rejected by API: [-4120] Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-06-01 13:54:04 | INFO     | bot.orders | Starting TWAP: BUY BTCUSDT total_qty=0.006 slices=3 interval=5.0s
+2026-06-01 13:54:04 | INFO     | bot.orders | TWAP slice 1/3: qty=0.002
+2026-06-01 13:54:04 | DEBUG    | bot.client | GET /fapi/v1/time params={}
+2026-06-01 13:54:05 | DEBUG    | bot.client | Response /fapi/v1/time: {'serverTime': 1780302250052}
+2026-06-01 13:54:05 | DEBUG    | bot.client | Time synced. offset=4527ms
+2026-06-01 13:54:05 | INFO     | bot.client | Submitting MARKET BUY order: BTCUSDT qty=0.002
+2026-06-01 13:54:05 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1780302250053, 'recvWindow': 5000}
+2026-06-01 13:54:05 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13677047577, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'o7WJIzDoKJmF7idIncfERF', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780302250371}
+2026-06-01 13:54:05 | INFO     | bot.orders | Order confirmed: orderId=13677047577 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:54:10 | INFO     | bot.orders | TWAP slice 2/3: qty=0.002
+2026-06-01 13:54:10 | INFO     | bot.client | Submitting MARKET BUY order: BTCUSDT qty=0.002
+2026-06-01 13:54:10 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1780302255361, 'recvWindow': 5000}
+2026-06-01 13:54:11 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13677052661, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'BWTIspfYsP4jsCaCNL65ac', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780302255698}
+2026-06-01 13:54:11 | INFO     | bot.orders | Order confirmed: orderId=13677052661 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:54:16 | INFO     | bot.orders | TWAP slice 3/3: qty=0.002
+2026-06-01 13:54:16 | INFO     | bot.client | Submitting MARKET BUY order: BTCUSDT qty=0.002
+2026-06-01 13:54:16 | DEBUG    | bot.client | POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1780302260695, 'recvWindow': 5000}
+2026-06-01 13:54:16 | DEBUG    | bot.client | Response /fapi/v1/order: {'orderId': 13677056546, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'TgfTHxJMDgHCBwKyQpvnyK', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780302261022}
+2026-06-01 13:54:16 | INFO     | bot.orders | Order confirmed: orderId=13677056546 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01 13:54:16 | INFO     | bot.orders | TWAP complete: 3/3 slices succeeded.
